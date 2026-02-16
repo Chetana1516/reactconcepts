@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task</title>
+    <style>
+        .comp
+        {
+        text-decoration:line-through;
+        color:blue;
+        }
+    </style>
+</head>
+<body>
+<h2>Java full stack task </h2>
+<input id="input" placeholder="Enter the task">
+<button id="butn">Add</button>
+<ul id="ulist"></ul>
+
+<script>
+    let input1=document.getElementById("input")
+    let butn1=document.getElementById("butn")
+    let ulist1=document.getElementById("ulist")
+
+    butn1.addEventListener("click",function(){
+    let data=input1.value
+
+    if(data=="")
+    return;
+
+    let li=document.createElement("li")
+    li.innerText=data
+
+    li.addEventListener("click",function(){
+    li.classList.toggle("comp")
+})
+
+    ulist1.appendChild(li)
+
+    input1.value=""
+
+})
+</script>
+
+
+</body>
+</html>
